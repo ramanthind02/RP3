@@ -1,0 +1,74 @@
+{
+  "regime_1_active_baseline": {
+    "ann_return": 0.078168033,
+    "ann_vol": 0.0814552017,
+    "sharpe": 0.9596444596,
+    "sortino": 1.3765304695,
+    "max_dd": -0.0878082191,
+    "ending_nav": 27057.381488,
+    "total_commission": 333.622234,
+    "rebalance_trade_days": 110,
+    "ann_2025": 0.1845929954,
+    "ann_2022": -0.136773157
+  },
+  "regime_2_zero_comm_fractional_daily_comp": {
+    "ann_return": 0.0761689237,
+    "ann_vol": 0.0796468552,
+    "sharpe": 0.9563330974,
+    "sortino": 1.3719214881,
+    "max_dd": -0.1988536187,
+    "ending_nav": 49167.546099,
+    "total_commission": 108.436374,
+    "rebalance_trade_days": 195,
+    "ann_2025": 0.200759686,
+    "ann_2022": -0.1421171687
+  },
+  "regime_3_margin_6pct_borrow_weekly_comp": {
+    "ann_return": 0.076592549,
+    "ann_vol": 0.093104358,
+    "sharpe": 0.8226526725,
+    "sortino": 1.1601974629,
+    "max_dd": -0.2009795239,
+    "ending_nav": 48377.373367,
+    "total_commission": 1632.040074,
+    "rebalance_trade_days": 557,
+    "ann_2025": 0.2302681882,
+    "ann_2022": -0.1400606296
+  },
+  "regime_4_flat_5usd_mintrade500_cashyield": {
+    "ann_return": 0.0746984156,
+    "ann_vol": 0.0815721687,
+    "sharpe": 0.9157340889,
+    "sortino": 1.3102491506,
+    "max_dd": -0.0913210564,
+    "ending_nav": 26300.2614,
+    "total_commission": 1621.443668,
+    "rebalance_trade_days": 110,
+    "ann_2025": 0.1815836368,
+    "ann_2022": -0.1378586159
+  },
+  "regime_5a_vol_window_20": {
+    "ann_return": 0.0744417644,
+    "ann_vol": 0.08161877,
+    "sharpe": 0.9120667266,
+    "sortino": 1.3024564052,
+    "max_dd": -0.093201182,
+    "ending_nav": 26362.417973,
+    "total_commission": 660.33257,
+    "rebalance_trade_days": 211,
+    "ann_2025": 0.2006613955,
+    "ann_2022": -0.1580228336
+  },
+  "regime_5b_vol_window_120": {
+    "ann_return": 0.0777631533,
+    "ann_vol": 0.0823903748,
+    "sharpe": 0.943837839,
+    "sortino": 1.3489679183,
+    "max_dd": -0.0970535964,
+    "ending_nav": 26783.880587,
+    "total_commission": 222.320281,
+    "rebalance_trade_days": 74,
+    "ann_2025": 0.1891876475,
+    "ann_2022": -0.1555208209
+  }
+}
