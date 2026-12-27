@@ -1,0 +1,16 @@
+# Excel temporary lock files
+~$*.xlsx
+~$*.xlsm
+*.tmp
+*.bak
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
